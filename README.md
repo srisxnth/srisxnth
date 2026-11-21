@@ -1,28 +1,18 @@
-# Dinesh SriSanth.Adari
+<div align="center">
 
-Founder-Engineer building production-grade systems across **Web3, full-stack, and blockchain**.
+<br>
 
-I focus on execution over hype, systems over demos, and long-term impact.
+# Srisanth
 
----
+### The AI that works with you.
 
-### Currently
-- Building **mycrux** & **Cruxy**
-- Shaping **D&Co. Digital**
-- Exploring system design, Web3, and scalable platforms
+<br>
 
----
+[**cruxy.ai**](https://cruxy.ai)
 
-### Tech
-Solidity · Ethereum · React · Vue · Node.js · MySQL · MongoDB · Redis · Cloudflare
+<br>
+<br>
 
----
+<sub>Founder, Mycrux Private Limited · <a href="https://srisanth.in">srisanth.in</a></sub>
 
-### Links
-- https://srisanth.in 
-- https://linkedin.com/in/dineshsrisanthadari
-- hi@srisanth.in  
-
----
-
-*Still building. Still learning.*
+</div>
