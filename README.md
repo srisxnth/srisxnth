@@ -7,7 +7,7 @@ I focus on execution over hype, systems over demos, and long-term impact.
 ---
 
 ### Currently
-- Building **mycrux**
+- Building **mycrux** & **Cruxy**
 - Shaping **D&Co. Digital**
 - Exploring system design, Web3, and scalable platforms
 
