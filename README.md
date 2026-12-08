@@ -8,7 +8,7 @@
 
 <br>
 
-[**cruxy.ai**](https://cruxy.ai)
+[**mycruxgroup**](https://mycruxgroup.com)
 
 <br>
 <br>
